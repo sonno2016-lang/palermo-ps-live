@@ -1,6 +1,41 @@
 {
   "ingrassia": {
-    "errore": "HTTPSConnectionPool(host='www.asppalermo.org', port=443): Max retries exceeded with url: /attese_ps/index_mod2.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.asppalermo.org', port=443) at 0x7f59c32e2bd0>, 'Connection to www.asppalermo.org timed out. (connect timeout=12)'))"
+    "nome": "Palermo - Ingrassia",
+    "data": {
+      "rosso": {
+        "in_attesa": 0,
+        "in_trattamento": 6,
+        "in_osservazione": 0,
+        "totale": 6
+      },
+      "arancione": {
+        "in_attesa": 4,
+        "in_trattamento": 4,
+        "in_osservazione": 3,
+        "totale": 11
+      },
+      "verde": {
+        "in_attesa": 4,
+        "in_trattamento": 2,
+        "in_osservazione": 1,
+        "totale": 7
+      },
+      "bianco": {
+        "in_attesa": 0,
+        "in_trattamento": 0,
+        "in_osservazione": 0,
+        "totale": 0
+      }
+    },
+    "extra": {
+      "numero_posti_tecnico": null,
+      "indice_sovraffollamento": null
+    },
+    "totali": {
+      "in_attesa": 8,
+      "in_trattamento": 12,
+      "in_osservazione": 4
+    }
   },
   "buccheri": {
     "nome": "Palermo - Buccheri La Ferla",
@@ -15,7 +50,7 @@
       },
       "verde": {
         "in_attesa": 11,
-        "in_trattamento": 2
+        "in_trattamento": 3
       },
       "bianco": {
         "in_attesa": 0,
@@ -23,16 +58,59 @@
       }
     },
     "totali": {
-      "pazienti": 15
+      "pazienti": 19
     },
     "extra": {
-      "accessi_giorno": 58,
-      "accessi_anno": 40761,
+      "accessi_giorno": 69,
+      "accessi_anno": 40772,
       "indice_sovraffollamento": "408%"
     }
   },
   "policlinico": {
-    "errore": "HTTPSConnectionPool(host='www.policlinico.pa.it', port=443): Max retries exceeded with url: /o/PoliclinicoPaRestBuilder/v1.0/ProntoSoccorso (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.policlinico.pa.it', port=443) at 0x7f59c30f81d0>, 'Connection to www.policlinico.pa.it timed out. (connect timeout=12)'))"
+    "nome": "Palermo - Policlinico",
+    "data": {
+      "rosso": {
+        "in_attesa": 0,
+        "in_trattamento": 5.0,
+        "carichi_urgenti": 22.0,
+        "tempo_attesa": "30m "
+      },
+      "arancione": {
+        "in_attesa": 0,
+        "in_trattamento": 10.0,
+        "carichi_urgenti": 43.0,
+        "tempo_attesa": "2h  27m "
+      },
+      "azzurro": {
+        "in_attesa": 6.0,
+        "in_trattamento": 6.0,
+        "carichi_urgenti": 26.0,
+        "tempo_attesa": "3h  21m "
+      },
+      "verde": {
+        "in_attesa": 6.0,
+        "in_trattamento": 2.0,
+        "carichi_urgenti": 9.0,
+        "tempo_attesa": "1h  58m "
+      },
+      "bianco": {
+        "in_attesa": 0,
+        "in_trattamento": 0,
+        "carichi_urgenti": 0.0,
+        "tempo_attesa": "2h  56m "
+      }
+    },
+    "totali": {
+      "in_attesa": 12.0,
+      "in_trattamento": 23.0
+    },
+    "extra": {
+      "permanenza_24h": 28,
+      "permanenza_24_48h": 9,
+      "permanenza_oltre_24h": 7,
+      "posti_tecnici_presidiati": 25,
+      "indice_sovraffollamento": 176.0
+    }
   },
   "villasofia": {
     "errore": "HTTPSConnectionPool(host='www.ospedaliriunitipalermo.it', port=443): Max retries exceeded with url: /amministrazione-trasparente/servizi-erogati/liste-di-attesa/pazienti-in-attesa-al-pronto-soccorso/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.ospedaliriunitipalermo.it', port=443): Failed to establish a new connection: [Errno 22] Invalid argument\"))"
@@ -41,6 +119,6 @@
     "errore": "HTTPSConnectionPool(host='www.ospedaliriunitipalermo.it', port=443): Max retries exceeded with url: /amministrazione-trasparente/servizi-erogati/liste-di-attesa/pazienti-in-attesa-al-pronto-soccorso/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.ospedaliriunitipalermo.it', port=443): Failed to establish a new connection: [Errno 22] Invalid argument\"))"
   },
   "civico": {
-    "errore": "HTTPSConnectionPool(host='www.arnascivico.it', port=443): Max retries exceeded with url: /index.php?option=com_content&view=article&id=3415&catid=24&Itemid=139 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.arnascivico.it', port=443) at 0x7f59c30fbc90>, 'Connection to www.arnascivico.it timed out. (connect timeout=12)'))"
+    "errore": "HTTPSConnectionPool(host='www.arnascivico.it', port=443): Max retries exceeded with url: /index.php?option=com_content&view=article&id=3415&catid=24&Itemid=139 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.arnascivico.it', port=443) at 0x7f348ba5b490>, 'Connection to www.arnascivico.it timed out. (connect timeout=12)'))"
   }
 }

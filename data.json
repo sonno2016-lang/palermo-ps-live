@@ -3,22 +3,22 @@
     "nome": "Palermo - Ingrassia",
     "data": {
       "rosso": {
-        "in_attesa": 4,
-        "in_trattamento": 11,
-        "in_osservazione": 3,
-        "totale": 18
+        "in_attesa": 0,
+        "in_trattamento": 10,
+        "in_osservazione": 1,
+        "totale": 11
       },
       "arancione": {
-        "in_attesa": 8,
-        "in_trattamento": 7,
+        "in_attesa": 0,
+        "in_trattamento": 9,
         "in_osservazione": 2,
-        "totale": 17
+        "totale": 11
       },
       "verde": {
-        "in_attesa": 3,
-        "in_trattamento": 1,
+        "in_attesa": 1,
+        "in_trattamento": 0,
         "in_osservazione": 0,
-        "totale": 4
+        "totale": 1
       },
       "bianco": {
         "in_attesa": 0,
@@ -32,9 +32,9 @@
       "indice_sovraffollamento": null
     },
     "totali": {
-      "in_attesa": 15,
+      "in_attesa": 1,
       "in_trattamento": 19,
-      "in_osservazione": 6
+      "in_osservazione": 4
     }
   },
   "buccheri": {
@@ -42,15 +42,15 @@
     "data": {
       "rosso": {
         "in_attesa": 0,
-        "in_trattamento": 5
+        "in_trattamento": 6
       },
       "giallo": {
         "in_attesa": 0,
         "in_trattamento": 0
       },
       "verde": {
-        "in_attesa": 28,
-        "in_trattamento": 3
+        "in_attesa": 27,
+        "in_trattamento": 2
       },
       "bianco": {
         "in_attesa": 0,
@@ -58,12 +58,12 @@
       }
     },
     "totali": {
-      "pazienti": 34
+      "pazienti": 41
     },
     "extra": {
-      "accessi_giorno": 114,
-      "accessi_anno": 41636,
-      "indice_sovraffollamento": "523%"
+      "accessi_giorno": 5,
+      "accessi_anno": 41680,
+      "indice_sovraffollamento": "558%"
     }
   },
   "policlinico": {
@@ -71,45 +71,45 @@
     "data": {
       "rosso": {
         "in_attesa": 0,
-        "in_trattamento": 7.0,
-        "carichi_urgenti": 19.0,
+        "in_trattamento": 3.0,
+        "carichi_urgenti": 9.0,
         "tempo_attesa": "29m "
       },
       "arancione": {
-        "in_attesa": 4.0,
-        "in_trattamento": 12.0,
-        "carichi_urgenti": 33.0,
+        "in_attesa": 0,
+        "in_trattamento": 13.0,
+        "carichi_urgenti": 39.0,
         "tempo_attesa": "2h  30m "
       },
       "azzurro": {
-        "in_attesa": 10.0,
-        "in_trattamento": 8.0,
-        "carichi_urgenti": 22.0,
-        "tempo_attesa": "3h  26m "
+        "in_attesa": 4.0,
+        "in_trattamento": 11.0,
+        "carichi_urgenti": 33.0,
+        "tempo_attesa": "3h  28m "
       },
       "verde": {
-        "in_attesa": 5.0,
-        "in_trattamento": 9.0,
-        "carichi_urgenti": 25.0,
-        "tempo_attesa": "2h  8m "
+        "in_attesa": 10.0,
+        "in_trattamento": 5.0,
+        "carichi_urgenti": 15.0,
+        "tempo_attesa": "2h  9m "
       },
       "bianco": {
-        "in_attesa": 1.0,
-        "in_trattamento": 0,
-        "carichi_urgenti": 0.0,
-        "tempo_attesa": "3h  4m "
+        "in_attesa": 0,
+        "in_trattamento": 1.0,
+        "carichi_urgenti": 3.0,
+        "tempo_attesa": "3h  8m "
       }
     },
     "totali": {
-      "in_attesa": 20.0,
-      "in_trattamento": 36.0
+      "in_attesa": 14.0,
+      "in_trattamento": 33.0
     },
     "extra": {
-      "permanenza_24h": 46,
+      "permanenza_24h": 39,
       "permanenza_24_48h": 11,
       "permanenza_oltre_24h": 6,
       "posti_tecnici_presidiati": 25,
-      "indice_sovraffollamento": 252.0
+      "indice_sovraffollamento": 224.0
     }
   },
   "villasofia": {
@@ -119,6 +119,6 @@
     "errore": "HTTPSConnectionPool(host='www.ospedaliriunitipalermo.it', port=443): Max retries exceeded with url: /amministrazione-trasparente/servizi-erogati/liste-di-attesa/pazienti-in-attesa-al-pronto-soccorso/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.ospedaliriunitipalermo.it', port=443): Failed to establish a new connection: [Errno 22] Invalid argument\"))"
   },
   "civico": {
-    "errore": "HTTPSConnectionPool(host='www.arnascivico.it', port=443): Max retries exceeded with url: /index.php?option=com_content&view=article&id=3415&catid=24&Itemid=139 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.arnascivico.it', port=443) at 0x7f1796692110>, 'Connection to www.arnascivico.it timed out. (connect timeout=12)'))"
+    "errore": "HTTPSConnectionPool(host='www.arnascivico.it', port=443): Max retries exceeded with url: /index.php?option=com_content&view=article&id=3415&catid=24&Itemid=139 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.arnascivico.it', port=443) at 0x7f3aacb8a850>, 'Connection to www.arnascivico.it timed out. (connect timeout=12)'))"
   }
 }
